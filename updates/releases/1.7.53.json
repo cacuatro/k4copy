@@ -1,0 +1,12 @@
+{
+  "manifest": {
+    "product": "K4Signals",
+    "channel": "stable",
+    "version": "1.7.53",
+    "min_version": "1.3.4",
+    "package_path": "updates/packages/1.7.53.zip.b64",
+    "size": 486316,
+    "sha256": "52665ed874dfb70102d742ac191be2e48f46a007ab707c74753fd4eda6bb298b"
+  },
+  "signature": "sIJOgvRiq84/2c7p+o77bdZ6Nnva7cn+zStCykIaIUwCRahdAfps8ox2C/EhYg+n3feH209L+ugGyWOmn3XCjgB7fBcsdRxd1IyQmhBXfiJMFOZnzQRKZWVJK+DcEic5ssZRJVENJ9fFId/nkElwg+LfliKq85r3t6LRmwbWDI704mANoqL05IB0yYz+A3P26JJX9tWDXY6oUHi/2bLQeSPf1m5+N7rvw5Cp/0KNIuZ3oBY8Ev4l1yJbaltWjf6M/1ep2sFL4ts7cVJDwfWI2kU9xvglMIXKBruLiH+1Jd+KzxQmgW5w6dypkjhoMVXMpH10fnRBTN178KtQFAu2CzyGSXGYyCYKKtfrKqdldNR58yVLYbjkkbGkxzY47JYF+98a4f2cjKbzX4JOISMzwgD9UkWn9O5Yq9+Ec0WMVy9F7/FBpXyEKQWGacgDB1zHufMZQ/nT9hmZCXS/7CXgjcvLDtrK+rm56l2YpUXng/h+/J3iG9ztFnAvQ0sJqb7x"
+}

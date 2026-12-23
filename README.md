@@ -2,7 +2,17 @@
 
 Canal público de distribuição do K4 Signals para Windows, autorizado pelo proprietário.
 
-Versão estável: **1.7.8**, cumulativa a partir da **1.3.4**.
+A versão estável **1.7.53** é cumulativa a partir da **1.3.4**.
+
+## Recuperar a inicialização no Windows
+
+Se o painel não abrir e o Python exibir “No pyvenv.cfg file”, [baixe o reparador da versão 1.7.53](https://github.com/cacuatro/k4copy/raw/refs/heads/main/updates/repair/K4_Signals_Reparo_1.7.53.zip). Extraia o ZIP inteiro e execute `REPARAR_E_ATUALIZAR.bat` com o mesmo usuário do Windows. O reparador verifica o pacote assinado, tenta recuperar o ambiente Python e abre apenas o painel. Confira a conta e o modo antes de clicar em **Iniciar acompanhamento**.
+
+Nas instalações que abrem normalmente, a atualização automática continua disponível. A versão 1.7.53 adapta os atalhos padrão reconhecidos para verificar a falta do arquivo de configuração antes de abrir o painel. Se necessário, o reparador manual pode criar um ambiente separado, preservando o anterior. Os eventos de recuperação ficam em `data/startup.log`. As regras de negociação permanecem as da 1.7.52.
+
+O SHA-256 do ZIP de reparo é `ea7242dc7228081732cb3ff8c1a4c91b42f856ceffa30fc4e4455cf2ed521ed1`.
+
+## Atualizações automáticas
 
 O cliente consulta `updates/stable.json` após 15 segundos e a cada cinco minutos, enquanto o painel está aberto. A preferência pode ser desligada no rodapé. Instale o FIX 1.6.0 uma vez para habilitar o atualizador.
 
