@@ -2,11 +2,11 @@
   "manifest": {
     "product": "K4Signals",
     "channel": "stable",
-    "version": "1.7.54",
+    "version": "1.7.55",
     "min_version": "1.3.4",
-    "package_path": "updates/packages/1.7.54.zip.b64",
-    "size": 487870,
-    "sha256": "3c8c8c3ac0820a2c9d73f2e7b739c31c0d2dca252c0560fcfaa6a65139324df6"
+    "package_path": "updates/packages/1.7.55.zip.b64",
+    "size": 490418,
+    "sha256": "6b5fce03726b22de6dab2bd3b19d0be2eb9a7eaf14627a840dcc8db685faad5b"
   },
-  "signature": "JuAemYTudhBloF5a/J43BjtAPuqz0thJMt5o/jMsVsEJmWKCTzkYJ8299eEJTiy1iq9ii3lp/drasoIY9zMR6OnYxErxfSSfo1aecO1hL2eQ7EwJ90+8R0OGudRmJyy2P+hUXB9ANkKgzQrBwU0N8jRPNpH92I7ctIVk05K29Bg+XDVfqEPyflhhDjkzSdIdhKh94PKOdFL7PODStUOwyqKUemTq5x8/NUmxPr6FHU/jKzir7wFMX7qpwAGDTlYNMc8nj0zJeNljhkeJjN5CaLMu78QIT9p88/hzIUxhzZ6PuZskMJyJgbW5B4uT9fZmRb1xt698YHcScyu/iu2zbR/SwrIUYquzwE5hGUK4vQOADz4PW5f3m5JdbR/wApN/pfjibsF/0d+7lqtFn7wUYCuSmJar1Pz6PcFMGVsjtOHTqWT8E1okuAu+DqQmNd2/nuIYZOoK8FuAuyfGdzpcOR26cKfk3dlSr075NwFlhQxM4+2/Y7yfAl44yq/JeA39"
+  "signature": "KGhNHUQu42+eHydsOsqq4vjcBdt6uaD4YupDkDm3lQWP4LCeJpv4fPH0dgN8PHSdsoj31XIVWkQORBAvG1Qp+/wuNYxq3ADWgJ1HA9pay7CZBBgiJeucCzg3ewp/IOwT5iqhGUoqb2rVBH0y2bUTZ9DCXaw0DFm3OPcqGDDsor+UvBWFPivqI9DXKVeed8PrLm1dCs9BGy1W4p2k/BV6dD9BT9a6G7nDdvQcigjGpIgwG1CPLvrmc74wMdjmVNf1VsDx2z3D5WN+b0eLkPsK8Ok/j0/9W5QDPUMV+yNNdT3reMX6jjHjjLUC3SYpn1pGyUAUErC8UC4/rd//LteW3eJMkXRzcx52j8TOLnLFb4R3s38F4/M13KpxPxh76WuxDngwqZL/UsUYhpHq72MKCCdXE7VgfVR/B5XBd1mKvlZ2E3GYN8s+JyKcsd+HNiS9ew+664IVBiH+b0wrex9WMf4RuRNCTIzQqIgPz7S76jbC6gxObS4hafZ1SUTsIwJk"
 }
